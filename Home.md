@@ -3,5 +3,9 @@ I record my learning progress and share my thoughts here.
 ## Good book to read:
 1. Pattern recognition and machine learning (By Bishop)
 
-2. Python data science handbook
+2. Python data science handbook.
 https://jakevdp.github.io/PythonDataScienceHandbook/
+3. Machine Learning: A Probabilistic Perspective. 
+https://ebookcentral.proquest.com/lib/purdue/reader.action?docID=3339490 
+4. Dive into deep learning. 
+https://d2l.ai/chapter_preface/index.html
