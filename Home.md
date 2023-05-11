@@ -13,3 +13,5 @@ https://d2l.ai/chapter_preface/index.html
 
 # Resource about photogrammetry 
 https://www.ipb.uni-bonn.de/teaching/ 
+### Book
+https://link.springer.com/content/pdf/10.1007/978-3-319-11550-4.pdf 
