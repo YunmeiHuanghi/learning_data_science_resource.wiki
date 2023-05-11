@@ -9,3 +9,7 @@ https://jakevdp.github.io/PythonDataScienceHandbook/
 https://ebookcentral.proquest.com/lib/purdue/reader.action?docID=3339490 
 4. Dive into deep learning. 
 https://d2l.ai/chapter_preface/index.html
+
+
+# Resource about photogrammetry 
+https://www.ipb.uni-bonn.de/teaching/ 
